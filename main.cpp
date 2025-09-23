@@ -7,7 +7,7 @@ public:
     Node* next;
 };
 
-
+//гарно написана робота, але варто додавати роботи у різні гілки ОДНОГО репозиторію!!! - 100/100
 Node* makelist() {
     int value;
     cout << "Elements, type 0 to stop: ";
